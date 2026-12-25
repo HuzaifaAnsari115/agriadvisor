@@ -1,0 +1,1740 @@
+[
+ {
+  "id": "R3_apple",
+  "level": 3,
+  "var": "suitable",
+  "val": "apple",
+  "why": "apple grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 120.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 145.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 195.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 205.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 21.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 24.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 90.0
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 95.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 6.5
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 100.5
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 124.6
+   }
+  ]
+ },
+ {
+  "id": "R3_banana",
+  "level": 3,
+  "var": "suitable",
+  "val": "banana",
+  "why": "banana grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 81.5
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 119.3
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 70.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 95.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 45.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 55.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 29.8
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 75.2
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 85.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 6.5
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 90.2
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 119.8
+   }
+  ]
+ },
+ {
+  "id": "R3_blackgram",
+  "level": 3,
+  "var": "suitable",
+  "val": "blackgram",
+  "why": "blackgram grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 20.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 58.3
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 55.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 80.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 25.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 35.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 60.1
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 69.8
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.8
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 60.4
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 74.9
+   }
+  ]
+ },
+ {
+  "id": "R3_chickpea",
+  "level": 3,
+  "var": "suitable",
+  "val": "chickpea",
+  "why": "chickpea grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 20.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 59.3
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 55.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 79.3
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 75.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 85.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 17.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 21.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 14.2
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 19.9
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.9
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 8.9
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 65.2
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 94.2
+   }
+  ]
+ },
+ {
+  "id": "R3_coconut",
+  "level": 3,
+  "var": "suitable",
+  "val": "coconut",
+  "why": "coconut grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 5.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 30.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 25.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 35.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 29.8
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 90.5
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 100.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 6.5
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 131.1
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 225.0
+   }
+  ]
+ },
+ {
+  "id": "R3_coffee",
+  "level": 3,
+  "var": "suitable",
+  "val": "coffee",
+  "why": "coffee grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 80.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 120.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 25.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 35.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 23.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 27.9
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 50.4
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 69.8
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.0
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.5
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 115.2
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 198.1
+   }
+  ]
+ },
+ {
+  "id": "R3_cotton",
+  "level": 3,
+  "var": "suitable",
+  "val": "cotton",
+  "why": "cotton grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 100.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 140.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 60.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 22.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 26.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 75.2
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 84.9
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.8
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 8.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 60.7
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 99.6
+   }
+  ]
+ },
+ {
+  "id": "R3_grapes",
+  "level": 3,
+  "var": "suitable",
+  "val": "grapes",
+  "why": "grapes grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.7
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 120.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 145.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 195.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 205.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 9.3
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 41.8
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 80.0
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 84.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 6.5
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 65.0
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 74.7
+   }
+  ]
+ },
+ {
+  "id": "R3_jute",
+  "level": 3,
+  "var": "suitable",
+  "val": "jute",
+  "why": "jute grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 60.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 100.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 59.3
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 45.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 23.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 27.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 70.8
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 89.9
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.0
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.5
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 150.5
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 199.6
+   }
+  ]
+ },
+ {
+  "id": "R3_kidneybeans",
+  "level": 3,
+  "var": "suitable",
+  "val": "kidneybeans",
+  "why": "kidneybeans grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 37.7
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 55.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 80.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 15.4
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 24.9
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 18.1
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 6.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 60.7
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 147.2
+   }
+  ]
+ },
+ {
+  "id": "R3_lentil",
+  "level": 3,
+  "var": "suitable",
+  "val": "lentil",
+  "why": "lentil grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 55.7
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 80.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 24.3
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 18.2
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 29.9
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 60.2
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 69.6
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.9
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.8
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 35.1
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 54.6
+   }
+  ]
+ },
+ {
+  "id": "R3_maize",
+  "level": 3,
+  "var": "suitable",
+  "val": "maize",
+  "why": "maize grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 60.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 99.3
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 60.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 18.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 26.3
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 55.4
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 73.9
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 62.1
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 109.4
+   }
+  ]
+ },
+ {
+  "id": "R3_mango",
+  "level": 3,
+  "var": "suitable",
+  "val": "mango",
+  "why": "mango grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 25.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 35.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 27.2
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 36.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 45.5
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 54.9
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 4.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 89.7
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 100.8
+   }
+  ]
+ },
+ {
+  "id": "R3_mothbeans",
+  "level": 3,
+  "var": "suitable",
+  "val": "mothbeans",
+  "why": "mothbeans grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 1.5
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 59.3
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 24.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 31.8
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 40.4
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 64.8
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 3.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 10.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 31.6
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 74.4
+   }
+  ]
+ },
+ {
+  "id": "R3_mungbean",
+  "level": 3,
+  "var": "suitable",
+  "val": "mungbean",
+  "why": "mungbean grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 1.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 60.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 27.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 29.9
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 80.1
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 90.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.2
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.2
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 36.3
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 59.9
+   }
+  ]
+ },
+ {
+  "id": "R3_muskmelon",
+  "level": 3,
+  "var": "suitable",
+  "val": "muskmelon",
+  "why": "muskmelon grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 81.5
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 120.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 5.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 30.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 45.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 55.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 27.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 30.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 90.0
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 94.9
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.0
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 6.8
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 20.3
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 29.2
+   }
+  ]
+ },
+ {
+  "id": "R3_orange",
+  "level": 3,
+  "var": "suitable",
+  "val": "orange",
+  "why": "orange grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 39.3
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 5.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 30.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 5.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 15.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 10.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 34.7
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 90.0
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 95.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.0
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 8.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 100.1
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 119.5
+   }
+  ]
+ },
+ {
+  "id": "R3_papaya",
+  "level": 3,
+  "var": "suitable",
+  "val": "papaya",
+  "why": "papaya grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 31.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 70.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 46.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 69.3
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 45.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 55.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 23.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 43.5
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 90.0
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 95.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 41.3
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 243.8
+   }
+  ]
+ },
+ {
+  "id": "R3_pigeonpeas",
+  "level": 3,
+  "var": "suitable",
+  "val": "pigeonpeas",
+  "why": "pigeonpeas grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.7
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 55.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 80.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 15.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 18.3
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 37.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 31.7
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 69.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 4.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.4
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 91.6
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 197.6
+   }
+  ]
+ },
+ {
+  "id": "R3_pomegranate",
+  "level": 3,
+  "var": "suitable",
+  "val": "pomegranate",
+  "why": "pomegranate grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 0.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 40.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 5.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 29.3
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 45.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 18.0
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 25.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 85.1
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 95.0
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.5
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.2
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 102.5
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 112.5
+   }
+  ]
+ },
+ {
+  "id": "R3_rice",
+  "level": 3,
+  "var": "suitable",
+  "val": "rice",
+  "why": "rice grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 60.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 99.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 59.3
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 35.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 45.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 20.3
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 26.9
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 80.1
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 84.9
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 5.0
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.9
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 182.6
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 298.5
+   }
+  ]
+ },
+ {
+  "id": "R3_watermelon",
+  "level": 3,
+  "var": "suitable",
+  "val": "watermelon",
+  "why": "watermelon grew within these ranges in the training data (1%-99% percentiles)",
+  "conds": [
+   {
+    "var": "N",
+    "op": ">=",
+    "val": 80.0
+   },
+   {
+    "var": "N",
+    "op": "<=",
+    "val": 120.0
+   },
+   {
+    "var": "P",
+    "op": ">=",
+    "val": 5.0
+   },
+   {
+    "var": "P",
+    "op": "<=",
+    "val": 30.0
+   },
+   {
+    "var": "K",
+    "op": ">=",
+    "val": 45.0
+   },
+   {
+    "var": "K",
+    "op": "<=",
+    "val": 55.0
+   },
+   {
+    "var": "temperature",
+    "op": ">=",
+    "val": 24.1
+   },
+   {
+    "var": "temperature",
+    "op": "<=",
+    "val": 27.0
+   },
+   {
+    "var": "humidity",
+    "op": ">=",
+    "val": 80.0
+   },
+   {
+    "var": "humidity",
+    "op": "<=",
+    "val": 89.8
+   },
+   {
+    "var": "ph",
+    "op": ">=",
+    "val": 6.0
+   },
+   {
+    "var": "ph",
+    "op": "<=",
+    "val": 7.0
+   },
+   {
+    "var": "rainfall",
+    "op": ">=",
+    "val": 40.2
+   },
+   {
+    "var": "rainfall",
+    "op": "<=",
+    "val": 59.7
+   }
+  ]
+ }
+]

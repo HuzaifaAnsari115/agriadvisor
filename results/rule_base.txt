@@ -1,0 +1,64 @@
+R1_N_low: IF N < 40 THEN n_class = low
+R1_N_medium: IF N >= 40 AND N < 80 THEN n_class = medium
+R1_N_high: IF N >= 80 THEN n_class = high
+R1_P_low: IF P < 35 THEN p_class = low
+R1_P_medium: IF P >= 35 AND P < 100 THEN p_class = medium
+R1_P_high: IF P >= 100 THEN p_class = high
+R1_K_low: IF K < 35 THEN k_class = low
+R1_K_medium: IF K >= 35 AND K < 100 THEN k_class = medium
+R1_K_high: IF K >= 100 THEN k_class = high
+R1_temperature_cool: IF temperature < 20 THEN temp_class = cool
+R1_temperature_mild: IF temperature >= 20 AND temperature < 26 THEN temp_class = mild
+R1_temperature_warm: IF temperature >= 26 AND temperature < 30 THEN temp_class = warm
+R1_temperature_hot: IF temperature >= 30 THEN temp_class = hot
+R1_humidity_dry: IF humidity < 40 THEN humidity_class = dry
+R1_humidity_moderate: IF humidity >= 40 AND humidity < 75 THEN humidity_class = moderate
+R1_humidity_humid: IF humidity >= 75 THEN humidity_class = humid
+R1_ph_acidic: IF ph < 6.0 THEN ph_class = acidic
+R1_ph_neutral: IF ph >= 6.0 AND ph < 7.0 THEN ph_class = neutral
+R1_ph_alkaline: IF ph >= 7.0 THEN ph_class = alkaline
+R1_rainfall_low: IF rainfall < 70 THEN rain_class = low
+R1_rainfall_moderate: IF rainfall >= 70 AND rainfall < 130 THEN rain_class = moderate
+R1_rainfall_high: IF rainfall >= 130 AND rainfall < 200 THEN rain_class = high
+R1_rainfall_very_high: IF rainfall >= 200 THEN rain_class = very_high
+R2_tropical_wet_warm: IF temp_class is warm AND humidity_class is humid THEN climate = tropical_wet
+R2_tropical_wet_hot: IF temp_class is hot AND humidity_class is humid THEN climate = tropical_wet
+R2_temperate_humid: IF temp_class is mild AND humidity_class is humid THEN climate = temperate_humid
+R2_dry_air: IF humidity_class is dry THEN climate = dry
+R2_water_abundant: IF rain_class is very_high THEN water = abundant
+R2_water_scarce: IF rain_class is low THEN water = scarce
+R2_orchard_nutrients: IF p_class is high AND k_class is high THEN nutrients = orchard_type
+R2_nitrogen_rich: IF n_class is high THEN nutrients = nitrogen_rich
+R4_add_nitrogen: IF n_class is low THEN advice = Soil nitrogen is low: add urea or compost, or rotate with a legume.
+R4_add_phosphorus: IF p_class is low THEN advice = Soil phosphorus is low: add DAP or single super phosphate.
+R4_add_potassium: IF k_class is low THEN advice = Soil potassium is low: add muriate of potash or wood ash.
+R4_lime: IF ph_class is acidic THEN advice = Soil is acidic: apply agricultural lime to raise pH.
+R4_acidify: IF ph_class is alkaline THEN advice = Soil is alkaline: add gypsum, sulfur or organic matter to lower pH.
+R4_irrigate: IF water is scarce THEN advice = Rainfall is low: plan irrigation or choose drought-tolerant varieties.
+R4_drainage: IF water is abundant THEN advice = Rainfall is very high: use raised beds and drainage to avoid waterlogging.
+R4_mulch: IF climate is dry THEN advice = Air is dry: mulch to hold soil moisture.
+R4_heat: IF temp_class is hot THEN advice = Temperature is high: use heat-tolerant varieties and irrigate early in the day.
+R4_frost: IF temp_class is cool THEN advice = Temperature is low: protect seedlings from frost and sow later.
+R4_fungal: IF climate is tropical_wet THEN advice = Warm, humid conditions favour fungal disease: space plants and inspect leaves.
+R3_apple: IF N >= 0.0 AND N <= 40.0 AND P >= 120.0 AND P <= 145.0 AND K >= 195.0 AND K <= 205.0 AND temperature >= 21.1 AND temperature <= 24.0 AND humidity >= 90.0 AND humidity <= 95.0 AND ph >= 5.5 AND ph <= 6.5 AND rainfall >= 100.5 AND rainfall <= 124.6 THEN suitable = apple
+R3_banana: IF N >= 81.5 AND N <= 119.3 AND P >= 70.0 AND P <= 95.0 AND K >= 45.0 AND K <= 55.0 AND temperature >= 25.0 AND temperature <= 29.8 AND humidity >= 75.2 AND humidity <= 85.0 AND ph >= 5.5 AND ph <= 6.5 AND rainfall >= 90.2 AND rainfall <= 119.8 THEN suitable = banana
+R3_blackgram: IF N >= 20.0 AND N <= 58.3 AND P >= 55.0 AND P <= 80.0 AND K >= 15.0 AND K <= 25.0 AND temperature >= 25.1 AND temperature <= 35.0 AND humidity >= 60.1 AND humidity <= 69.8 AND ph >= 6.5 AND ph <= 7.8 AND rainfall >= 60.4 AND rainfall <= 74.9 THEN suitable = blackgram
+R3_chickpea: IF N >= 20.0 AND N <= 59.3 AND P >= 55.0 AND P <= 79.3 AND K >= 75.0 AND K <= 85.0 AND temperature >= 17.0 AND temperature <= 21.0 AND humidity >= 14.2 AND humidity <= 19.9 AND ph >= 5.9 AND ph <= 8.9 AND rainfall >= 65.2 AND rainfall <= 94.2 THEN suitable = chickpea
+R3_coconut: IF N >= 0.0 AND N <= 40.0 AND P >= 5.0 AND P <= 30.0 AND K >= 25.0 AND K <= 35.0 AND temperature >= 25.0 AND temperature <= 29.8 AND humidity >= 90.5 AND humidity <= 100.0 AND ph >= 5.5 AND ph <= 6.5 AND rainfall >= 131.1 AND rainfall <= 225.0 THEN suitable = coconut
+R3_coffee: IF N >= 80.0 AND N <= 120.0 AND P >= 15.0 AND P <= 40.0 AND K >= 25.0 AND K <= 35.0 AND temperature >= 23.1 AND temperature <= 27.9 AND humidity >= 50.4 AND humidity <= 69.8 AND ph >= 6.0 AND ph <= 7.5 AND rainfall >= 115.2 AND rainfall <= 198.1 THEN suitable = coffee
+R3_cotton: IF N >= 100.0 AND N <= 140.0 AND P >= 35.0 AND P <= 60.0 AND K >= 15.0 AND K <= 25.0 AND temperature >= 22.0 AND temperature <= 26.0 AND humidity >= 75.2 AND humidity <= 84.9 AND ph >= 5.8 AND ph <= 8.0 AND rainfall >= 60.7 AND rainfall <= 99.6 THEN suitable = cotton
+R3_grapes: IF N >= 0.7 AND N <= 40.0 AND P >= 120.0 AND P <= 145.0 AND K >= 195.0 AND K <= 205.0 AND temperature >= 9.3 AND temperature <= 41.8 AND humidity >= 80.0 AND humidity <= 84.0 AND ph >= 5.5 AND ph <= 6.5 AND rainfall >= 65.0 AND rainfall <= 74.7 THEN suitable = grapes
+R3_jute: IF N >= 60.0 AND N <= 100.0 AND P >= 35.0 AND P <= 59.3 AND K >= 35.0 AND K <= 45.0 AND temperature >= 23.0 AND temperature <= 27.0 AND humidity >= 70.8 AND humidity <= 89.9 AND ph >= 6.0 AND ph <= 7.5 AND rainfall >= 150.5 AND rainfall <= 199.6 THEN suitable = jute
+R3_kidneybeans: IF N >= 0.0 AND N <= 37.7 AND P >= 55.0 AND P <= 80.0 AND K >= 15.0 AND K <= 25.0 AND temperature >= 15.4 AND temperature <= 24.9 AND humidity >= 18.1 AND humidity <= 25.0 AND ph >= 5.5 AND ph <= 6.0 AND rainfall >= 60.7 AND rainfall <= 147.2 THEN suitable = kidneybeans
+R3_lentil: IF N >= 0.0 AND N <= 40.0 AND P >= 55.7 AND P <= 80.0 AND K >= 15.0 AND K <= 24.3 AND temperature >= 18.2 AND temperature <= 29.9 AND humidity >= 60.2 AND humidity <= 69.6 AND ph >= 5.9 AND ph <= 7.8 AND rainfall >= 35.1 AND rainfall <= 54.6 THEN suitable = lentil
+R3_maize: IF N >= 60.0 AND N <= 99.3 AND P >= 35.0 AND P <= 60.0 AND K >= 15.0 AND K <= 25.0 AND temperature >= 18.1 AND temperature <= 26.3 AND humidity >= 55.4 AND humidity <= 73.9 AND ph >= 5.5 AND ph <= 7.0 AND rainfall >= 62.1 AND rainfall <= 109.4 THEN suitable = maize
+R3_mango: IF N >= 0.0 AND N <= 40.0 AND P >= 15.0 AND P <= 40.0 AND K >= 25.0 AND K <= 35.0 AND temperature >= 27.2 AND temperature <= 36.0 AND humidity >= 45.5 AND humidity <= 54.9 AND ph >= 4.5 AND ph <= 7.0 AND rainfall >= 89.7 AND rainfall <= 100.8 THEN suitable = mango
+R3_mothbeans: IF N >= 1.5 AND N <= 40.0 AND P >= 35.0 AND P <= 59.3 AND K >= 15.0 AND K <= 25.0 AND temperature >= 24.1 AND temperature <= 31.8 AND humidity >= 40.4 AND humidity <= 64.8 AND ph >= 3.5 AND ph <= 10.0 AND rainfall >= 31.6 AND rainfall <= 74.4 THEN suitable = mothbeans
+R3_mungbean: IF N >= 1.0 AND N <= 40.0 AND P >= 35.0 AND P <= 60.0 AND K >= 15.0 AND K <= 25.0 AND temperature >= 27.0 AND temperature <= 29.9 AND humidity >= 80.1 AND humidity <= 90.0 AND ph >= 6.2 AND ph <= 7.2 AND rainfall >= 36.3 AND rainfall <= 59.9 THEN suitable = mungbean
+R3_muskmelon: IF N >= 81.5 AND N <= 120.0 AND P >= 5.0 AND P <= 30.0 AND K >= 45.0 AND K <= 55.0 AND temperature >= 27.0 AND temperature <= 30.0 AND humidity >= 90.0 AND humidity <= 94.9 AND ph >= 6.0 AND ph <= 6.8 AND rainfall >= 20.3 AND rainfall <= 29.2 THEN suitable = muskmelon
+R3_orange: IF N >= 0.0 AND N <= 39.3 AND P >= 5.0 AND P <= 30.0 AND K >= 5.0 AND K <= 15.0 AND temperature >= 10.1 AND temperature <= 34.7 AND humidity >= 90.0 AND humidity <= 95.0 AND ph >= 6.0 AND ph <= 8.0 AND rainfall >= 100.1 AND rainfall <= 119.5 THEN suitable = orange
+R3_papaya: IF N >= 31.0 AND N <= 70.0 AND P >= 46.0 AND P <= 69.3 AND K >= 45.0 AND K <= 55.0 AND temperature >= 23.1 AND temperature <= 43.5 AND humidity >= 90.0 AND humidity <= 95.0 AND ph >= 6.5 AND ph <= 7.0 AND rainfall >= 41.3 AND rainfall <= 243.8 THEN suitable = papaya
+R3_pigeonpeas: IF N >= 0.7 AND N <= 40.0 AND P >= 55.0 AND P <= 80.0 AND K >= 15.0 AND K <= 25.0 AND temperature >= 18.3 AND temperature <= 37.0 AND humidity >= 31.7 AND humidity <= 69.0 AND ph >= 4.5 AND ph <= 7.4 AND rainfall >= 91.6 AND rainfall <= 197.6 THEN suitable = pigeonpeas
+R3_pomegranate: IF N >= 0.0 AND N <= 40.0 AND P >= 5.0 AND P <= 29.3 AND K >= 35.0 AND K <= 45.0 AND temperature >= 18.0 AND temperature <= 25.0 AND humidity >= 85.1 AND humidity <= 95.0 AND ph >= 5.5 AND ph <= 7.2 AND rainfall >= 102.5 AND rainfall <= 112.5 THEN suitable = pomegranate
+R3_rice: IF N >= 60.0 AND N <= 99.0 AND P >= 35.0 AND P <= 59.3 AND K >= 35.0 AND K <= 45.0 AND temperature >= 20.3 AND temperature <= 26.9 AND humidity >= 80.1 AND humidity <= 84.9 AND ph >= 5.0 AND ph <= 7.9 AND rainfall >= 182.6 AND rainfall <= 298.5 THEN suitable = rice
+R3_watermelon: IF N >= 80.0 AND N <= 120.0 AND P >= 5.0 AND P <= 30.0 AND K >= 45.0 AND K <= 55.0 AND temperature >= 24.1 AND temperature <= 27.0 AND humidity >= 80.0 AND humidity <= 89.8 AND ph >= 6.0 AND ph <= 7.0 AND rainfall >= 40.2 AND rainfall <= 59.7 THEN suitable = watermelon
