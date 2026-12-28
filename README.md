@@ -11,41 +11,59 @@ system validates each suggestion and explains it with the rules that fired.
 ## Team
 | Member | Student ID | Role |
 |---|---|---|
-| Huzaifa Ansari (Leader) | [20241-37264] | Expert system |
-|  |  | ML models and evaluation |
-|  |  | App, deployment, repo |
+| [Name 1] (Leader) | [ID] | Expert system |
+| [Name 2] | [ID] | ML models and evaluation |
+| [Name 3] | [ID] | App, deployment, repo |
 
 ## Dataset
 Crop Recommendation Dataset (A. Ingle), Kaggle: https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
-2,200 rows, 22 crops, 7 features. See `data/README.md` for download steps.
+2,200 rows, 22 crops (100 each), 7 features (N, P, K, temperature, humidity, pH, rainfall).
+Download `Crop_recommendation.csv` into `data/raw/` (see `data/README.md`). No missing values or duplicates were found;
+outliers are kept because extreme values are real for some crops.
 
 ## Install and run locally
 ```bash
-git clone <REPO_URL> && cd csc413-g00-agriadvisor
+git clone <REPO_URL> && cd agriadvisor
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-# put Crop_recommendation.csv in data/raw/ first
-python -m src.data          # clean + split
+python -m src.data          # clean + stratified 80/20 split (seed 42)
 python -m src.eda           # figures in results/figures
-python -m src.baselines     # baseline table in results/
-python -m src.rules         # build rule base from the training split
+python -m src.baselines     # majority and random baselines, 5 seeds
+python -m src.rules         # build the 64-rule base from the training split
+python -m src.expert_eval   # expert system alone, 5 seeds
+python -m src.models        # KNN and SVM grid search, 5 seeds, saves models/
+python -m src.report        # merges everything into results/results_summary.md
 pytest -q                   # unit tests
 streamlit run app.py
 ```
+All experiments use 5 fixed seeds (42-46). Hyper-parameters are tuned by 5-fold cross-validation on the training
+split only; the test split is scored once per seed.
+
+## Method
+1. **Rule base** (`src/rules.py`): 23 classification rules, 8 composite rules, 22 crop rules (value ranges taken from the
+   training split) and 11 advice rules. See `docs/rule_base_design.md`.
+2. **Forward chaining** (`src/engine.py`): fires rules until no new fact appears and records the rule trace.
+3. **ML** (`src/models.py`): StandardScaler + KNN or RBF-SVM, tuned with grid search.
 
 ## Results
-_TODO: same numbers as the paper._
+Mean ± std over 5 seeds on the held-out test split (copy the table printed by `python -m src.report`):
+
+_TODO paste results/results_summary.md here; numbers must match the paper._
 
 ## Project structure
 ```
 app.py            Streamlit entry point
-src/              config, data, eda, baselines, rules (expert system), models (Day 22+)
+src/              config, data, eda, baselines, rules, engine, expert_eval, models, report
 tests/            unit tests
 notebooks/        experiments
 data/             README + sample only
+models/           trained KNN and SVM (small)
 results/          figures and tables
 docs/             paper, slides, proposal, rule-base design
 ```
+
+## AI-usage statement
+_TODO: list the tools used, for what, and how the output was checked (required by the course)._
 
 ## References
 _TODO_
