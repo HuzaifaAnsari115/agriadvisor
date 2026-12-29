@@ -1,6 +1,6 @@
 # AgriAdvisor: Expert System + Crop Recommendation ML
 
-**Live demo:** _TODO (Streamlit Community Cloud link)_ | **Demo video:** _TODO_
+**Live demo:** https://agriadvisorv1.streamlit.app/ | **Demo video:** _TODO_
 
 ![Screenshot of Application](image.png) 
 
