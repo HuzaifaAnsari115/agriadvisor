@@ -11,18 +11,22 @@ import pandas as pd
 
 from .config import RESULTS_DIR
 
-FILES = ["baselines_per_seed.csv", "expert_per_seed.csv", "model_results_per_seed.csv"]
-ORDER = ["majority_class", "stratified_random", "expert_system", "knn", "svm"]
+FILES = ["baselines_per_seed.csv", "expert_per_seed.csv", "model_results_per_seed.csv", "hybrid_per_seed.csv"]
+ORDER = ["majority_class", "stratified_random", "expert_system", "knn", "svm", "hybrid"]
 NAMES = {"majority_class": "Majority class", "stratified_random": "Stratified random",
-         "expert_system": "Expert system alone", "knn": "KNN", "svm": "SVM (RBF)"}
+         "expert_system": "Expert system alone", "knn": "KNN", "svm": "SVM (RBF)", "hybrid": "Hybrid (SVM + rules)"}
 
 
-def build(results_dir: Path) -> pd.DataFrame:
+def load_all(results_dir: Path) -> pd.DataFrame:
     frames = [pd.read_csv(Path(results_dir) / f)[["model", "seed", "accuracy", "macro_f1"]]
               for f in FILES if (Path(results_dir) / f).exists()]
     if not frames:
-        raise FileNotFoundError("No result files found. Run baselines, expert_eval and models first.")
-    df = pd.concat(frames)
+        raise FileNotFoundError("No result files found. Run baselines, expert_eval, models and hybrid_eval first.")
+    return pd.concat(frames)
+
+
+def build(results_dir: Path) -> pd.DataFrame:
+    df = load_all(results_dir)
     g = df.groupby("model")[["accuracy", "macro_f1"]].agg(["mean", "std"])
     out = pd.DataFrame({
         "model": [NAMES.get(m, m) for m in g.index],
