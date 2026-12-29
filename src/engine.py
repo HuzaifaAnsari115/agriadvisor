@@ -24,6 +24,7 @@ class ChainResult:
     cycles: int         # passes over the rule list until nothing new fired
     checks: int         # rules tested (a cost measure for the forward-vs-backward comparison)
     seconds: float      # wall-clock inference time
+    cond_evals: int = 0 # individual conditions evaluated
 
     def values(self, var: str) -> list:
         return sorted(v for k, v in self.facts if k == var)
@@ -37,7 +38,7 @@ def forward_chain(rules: list[Rule], readings: dict) -> ChainResult:
     facts: set = set()
     fired: list[Rule] = []
     pending = list(rules)
-    cycles = checks = 0
+    cycles = checks = evals = 0
     progress = True
     while progress:
         progress = False
@@ -45,14 +46,20 @@ def forward_chain(rules: list[Rule], readings: dict) -> ChainResult:
         still = []
         for r in pending:
             checks += 1
-            if all(holds(c, readings, facts) for c in r.conds):
+            ok = True
+            for c in r.conds:
+                evals += 1
+                if not holds(c, readings, facts):
+                    ok = False
+                    break
+            if ok:
                 facts.add((r.var, r.val))
                 fired.append(r)
                 progress = True
             else:
                 still.append(r)
         pending = still
-    return ChainResult(facts, fired, cycles, checks, time.perf_counter() - t0)
+    return ChainResult(facts, fired, cycles, checks, time.perf_counter() - t0, evals)
 
 
 # ------------------------------------------------------------------ expert-system prediction
