@@ -1,0 +1,5 @@
+{
+ "base_model": "svm",
+ "penalty": 0.0,
+ "seed": 42
+}

@@ -32,7 +32,10 @@ python -m src.baselines     # majority and random baselines, 5 seeds
 python -m src.rules         # build the 64-rule base from the training split
 python -m src.expert_eval   # expert system alone, 5 seeds
 python -m src.models        # KNN and SVM grid search, 5 seeds, saves models/
+python -m src.hybrid_eval   # hybrid (SVM + rules) over 5 seeds, saves models/hybrid_config.json
+python -m src.compare_chaining  # forward vs backward chaining on 50 test cases
 python -m src.report        # merges everything into results/results_summary.md
+python -m src.figures       # figures for the paper
 pytest -q                   # unit tests
 streamlit run app.py
 ```
@@ -43,7 +46,11 @@ split only; the test split is scored once per seed.
 1. **Rule base** (`src/rules.py`): 23 classification rules, 8 composite rules, 22 crop rules (value ranges taken from the
    training split) and 11 advice rules. See `docs/rule_base_design.md`.
 2. **Forward chaining** (`src/engine.py`): fires rules until no new fact appears and records the rule trace.
-3. **ML** (`src/models.py`): StandardScaler + KNN or RBF-SVM, tuned with grid search.
+3. **Backward chaining** (`src/backward.py`): proves "crop X is suitable", lists every reason, and names the readings it
+   still needs when some are missing.
+4. **ML** (`src/models.py`): StandardScaler + KNN or RBF-SVM, tuned with grid search.
+5. **Hybrid** (`src/hybrid.py`): the SVM ranks the top-3 crops, the rules confirm or flag each one, and flagged crops are
+   demoted by a penalty chosen by cross-validation on the training split (`src/hybrid_eval.py`).
 
 ## Results
 Mean ± std over 5 seeds on the held-out test split (copy the table printed by `python -m src.report`):
@@ -53,7 +60,8 @@ _TODO paste results/results_summary.md here; numbers must match the paper._
 ## Project structure
 ```
 app.py            Streamlit entry point
-src/              config, data, eda, baselines, rules, engine, expert_eval, models, report
+src/              config, data, eda, baselines, rules, engine, backward, hybrid, expert_eval, models,
+                  hybrid_eval, compare_chaining, report, figures
 tests/            unit tests
 notebooks/        experiments
 data/             README + sample only
