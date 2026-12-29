@@ -14,6 +14,7 @@ from __future__ import annotations
 import time
 from dataclasses import dataclass, field
 
+from .explain import feature_label, fmt_value, val_label, var_label
 from .rules import OPS, Cond, Rule
 
 PROVED, REFUTED, UNKNOWN = "proved", "refuted", "unknown"
@@ -37,12 +38,13 @@ class ProofResult:
 
 def _describe(c: Cond, value, ok: bool) -> str:
     if not c.numeric:
-        return f"{c.var} is {c.val}" if ok else f"{c.var} is not {c.val}"
+        return f"{var_label(c.var)} is {val_label(c.val)}" if ok else f"{var_label(c.var)} is not {val_label(c.val)}"
+    name, v, lim = feature_label(c.var), fmt_value(c.var, value), fmt_value(c.var, c.val)
     if c.op == ">=":
-        return f"{c.var} = {value:g} (minimum {c.val:g})" if ok else f"{c.var} = {value:g} is below the minimum {c.val:g}"
+        return f"{name} = {v} (minimum {lim})" if ok else f"{name} = {v} is below the minimum {lim}"
     if c.op == "<=":
-        return f"{c.var} = {value:g} (maximum {c.val:g})" if ok else f"{c.var} = {value:g} is above the maximum {c.val:g}"
-    return f"{c.var} = {value:g} {'satisfies' if ok else 'fails'} {c.var} {c.op} {c.val:g}"
+        return f"{name} = {v} (maximum {lim})" if ok else f"{name} = {v} is above the maximum {lim}"
+    return f"{name} = {v} {'satisfies' if ok else 'fails'} the limit of {lim}"
 
 
 def index_rules(rules: list[Rule]) -> dict:
