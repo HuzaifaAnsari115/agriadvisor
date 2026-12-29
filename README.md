@@ -2,7 +2,7 @@
 
 **Live demo:** _TODO (Streamlit Community Cloud link)_ | **Demo video:** _TODO_
 
-![App screenshot](results/figures/app_screenshot.png) <!-- TODO add screenshot -->
+![Screenshot of Application](image.png) 
 
 AgriAdvisor recommends a crop from seven soil and weather readings (N, P, K, temperature,
 humidity, pH, rainfall). KNN and SVM rank the crops; a forward/backward-chaining expert
@@ -10,21 +10,21 @@ system validates each suggestion and explains it with the rules that fired.
 
 ## Team
 | Member | Student ID | Role |
-|---|---|---|
-| [Name 1] (Leader) | [ID] | Expert system |
-| [Name 2] | [ID] | ML models and evaluation |
-| [Name 3] | [ID] | App, deployment, repo |
+
+| [Huzaifa Ansari | 20241-37264 | Expert system |
+|                               | ML models and evaluation |
+|                               | App, deployment, repo |
 
 ## Dataset
 Crop Recommendation Dataset (A. Ingle), Kaggle: https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
-2,200 rows, 22 crops (100 each), 7 features (N, P, K, temperature, humidity, pH, rainfall).
+2,200 rows, 22 crops (100 each), 7 features (Nitrogen, Phosphorus, Potassium, temperature, humidity, pH, rainfall).
 Download `Crop_recommendation.csv` into `data/raw/` (see `data/README.md`). No missing values or duplicates were found;
 outliers are kept because extreme values are real for some crops.
 
 ## Install and run locally
 ```bash
 git clone <REPO_URL> && cd agriadvisor
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+python -m venv .venv && source .venv/bin/activate      
 pip install -r requirements.txt
 python -m src.data          # clean + stratified 80/20 split (seed 42)
 python -m src.eda           # figures in results/figures
@@ -55,7 +55,15 @@ split only; the test split is scored once per seed.
 ## Results
 Mean ± std over 5 seeds on the held-out test split (copy the table printed by `python -m src.report`):
 
-_TODO paste results/results_summary.md here; numbers must match the paper._
+| model | accuracy | macro_f1 | seeds |
+|---|---|---|---|
+| Majority class | 0.0455 ± 0.0000 | 0.0040 ± 0.0000 | 5 |
+| Stratified random | 0.0464 ± 0.0097 | 0.0460 ± 0.0106 | 5 |
+| Expert system alone | 0.9895 ± 0.0030 | 0.9896 ± 0.0030 | 5 |
+| KNN | 0.9814 ± 0.0052 | 0.9814 ± 0.0053 | 5 |
+| SVM (RBF) | 0.9886 ± 0.0028 | 0.9886 ± 0.0028 | 5 |
+| Hybrid (SVM + rules) | 0.9932 ± 0.0023 | 0.9932 ± 0.0023 | 5 |
+
 
 ## Project structure
 ```
